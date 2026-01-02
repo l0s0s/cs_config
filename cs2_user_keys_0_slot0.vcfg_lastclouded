@@ -1,0 +1,18 @@
+"config"
+{
+	"bindings"
+	{
+		"6"		"<unbound>"
+		"f"		"slot10"
+		"7"		"<unbound>"
+		"8"		"<unbound>"
+		"MOUSE4"		"slot7"
+		"0"		"<unbound>"
+		"4"		"slot6"
+		"MWHEELUP"		"+lookatweapon"
+		"ALT"		"+voicerecord"
+		"SPACE"		"+jump"
+		"MWHEELDOWN"		"+jump"
+		"MOUSE5"		"slot8"
+	}
+}
